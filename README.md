@@ -8,7 +8,7 @@
 
 I am a junior undergraduate majoring in **Engineering Physics**, focusing on the intersection of physical modeling, numerical simulation, and data-driven methods. I use this GitHub space to document my learning journey, coursework simulations, and independent engineering projects.
 
--  **Major:** Engineering Physics (Year 3)
+-  **Major:** Engineering Physics
 -  **Interests:** Computational Physics, Machine Learning for Signal/Image Analysis, Optics & Materials
 -  **Currently building:** Stronger foundations in scientific Python, C/C++, MATLAB, and reproducible technical documentation with LaTeX
 -  **Reach me:** [maitheson111@gmail.com](mailto:maitheson111@gmail.com)
