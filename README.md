@@ -1,6 +1,6 @@
 # Hi, I'm Son T. Mai 👋
 
-**3rd-Year Engineering Physics Student** · Scientific Computing · AI & Signal Processing · Semiconductors & Optics
+**3rd-Year Engineering Physics Student** · Scientific Computing · AI & Signal Processing · Optics & Materials
 
 ---
 
@@ -9,7 +9,7 @@
 I am a junior undergraduate majoring in **Engineering Physics**, focusing on the intersection of physical modeling, numerical simulation, and data-driven methods. I use this GitHub space to document my learning journey, coursework simulations, and independent engineering projects.
 
 - 🎓 **Major:** Engineering Physics (Year 3)
-- 🔬 **Interests:** Computational Physics, Machine Learning for Signal/Image Analysis, Semiconductors, Optics & Materials
+- 🔬 **Interests:** Computational Physics, Machine Learning for Signal/Image Analysis, Optics & Materials
 - 🌱 **Currently building:** Stronger foundations in scientific Python, C/C++, MATLAB, and reproducible technical documentation with LaTeX
 - 📫 **Reach me:** [maitheson111@gmail.com](mailto:maitheson111@gmail.com)
 
@@ -21,7 +21,7 @@ I am a junior undergraduate majoring in **Engineering Physics**, focusing on the
 | :--- | :--- |
 | **Scientific Computing & Simulation** | Numerical methods, ODE/PDE solvers, physics modeling, data visualization |
 | **AI & Signal / Image Processing** | Machine learning fundamentals, spectral/signal filtering, optical & microscopy image analysis |
-| **Semiconductors, Optics & Materials** | Optical wave propagation, semiconductor device physics, experimental data fitting |
+| **Optics & Materials** | Optical wave propagation, diffraction & interference modeling, material property analysis |
 
 ---
 
@@ -52,7 +52,7 @@ I am a junior undergraduate majoring in **Engineering Physics**, focusing on the
 | :--- | :--- | :--- | :---: |
 | **Physics Simulation Notebooks** | Numerical solvers for classical & wave physics problems | Python, NumPy, Matplotlib | `In Progress` |
 | **Signal & Spectral Analysis Toolkit** | FFT filtering, noise reduction, and peak fitting for lab data | Python / MATLAB | `Planned` |
-| **Optical / Semiconductor Modeling** | Simulation of diffraction patterns or basic PN-junction characteristics | Python, SciPy | `Planned` |
+| **Optical Simulation & Modeling** | Simulation of interference, diffraction patterns, and thin-film optics | Python, SciPy | `Planned` |
 | **Scientific Lab Report Templates** | Clean, reusable LaTeX templates for physics lab reports | LaTeX | `Planned` |
 
 ---
@@ -60,4 +60,4 @@ I am a junior undergraduate majoring in **Engineering Physics**, focusing on the
 ### Connect
 
 [![Email](https://img.shields.io/badge/Email-1F2937?style=flat-square&logo=gmail&logoColor=white)](mailto:maitheson111@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-1F2937?style=flat-square&logo=github&logoColor=white)](https://github.com/boiuainswag)
+[![GitHub](https://img.shields.io/badge/GitHub-1F2937?style=flat-square&logo=github&logoColor=white)](https://github.com/boiuainswag)square&logo=github&logoColor=white)](https://github.com/boiuainswag)
