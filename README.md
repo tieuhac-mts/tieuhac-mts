@@ -60,4 +60,4 @@ I am a junior undergraduate majoring in **Engineering Physics**, focusing on the
 ### Connect
 
 [![Email](https://img.shields.io/badge/Email-1F2937?style=flat-square&logo=gmail&logoColor=white)](mailto:maitheson111@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-1F2937?style=flat-square&logo=github&logoColor=white)](https://github.com/boiuainswag)square&logo=github&logoColor=white)](https://github.com/boiuainswag)
+[![GitHub](https://img.shields.io/badge/GitHub-1F2937?style=flat-square&logo=github&logoColor=white)](https://github.com/boiuainswag)
