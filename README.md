@@ -1,4 +1,4 @@
-# Hi, I'm Son T. Mai 👋
+# Hi, I'm Son T. Mai 
 
 **3rd-Year Engineering Physics Student** · Scientific Computing · AI & Signal Processing · Optics & Materials
 
